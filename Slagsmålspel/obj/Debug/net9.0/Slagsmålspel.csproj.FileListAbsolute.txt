@@ -12,3 +12,4 @@ C:\Users\tim.fant\Programmering\Slagsmålspel\Slagsmålspel\obj\Debug\net9.0\ref
 C:\Users\tim.fant\Programmering\Slagsmålspel\Slagsmålspel\obj\Debug\net9.0\Slagsmålspel.pdb
 C:\Users\tim.fant\Programmering\Slagsmålspel\Slagsmålspel\obj\Debug\net9.0\Slagsmålspel.genruntimeconfig.cache
 C:\Users\tim.fant\Programmering\Slagsmålspel\Slagsmålspel\obj\Debug\net9.0\ref\Slagsmålspel.dll
+C:\Users\tim.fant\Programmering\Slagsmålspel\Slagsmålspel\obj\Debug\net9.0\Slagsmålspel.sourcelink.json
