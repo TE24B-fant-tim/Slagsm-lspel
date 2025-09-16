@@ -1,4 +1,4 @@
-﻿// Random gen = new(6);
+﻿
 Console.WriteLine("Utse ditt namn");
 
 string q1 = Console.ReadLine();
